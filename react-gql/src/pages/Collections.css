@@ -1,0 +1,10 @@
+.allModels {
+justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.model_image {
+    max-width: 1000px;
+    height: 140px;
+}

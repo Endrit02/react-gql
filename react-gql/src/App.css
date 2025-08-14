@@ -1,0 +1,119 @@
+.App {
+  font-family: satoshi;
+  overflow-x: hidden;
+
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.headerContent{
+  margin-top: 235px;
+  margin-right: 140px;
+}
+.headerContent h1 {
+  width: 508px;
+   font-size: 56px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 100%;
+}
+.headerContent h1 span, .blackContainer h1 span, .mainContent h1 span, h2 span {
+  color:#FF6428;
+}
+
+.headerContent p {
+  width: 398px;
+  height: 44px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  margin-left: 45px;
+}
+
+
+
+.mainContent{
+  text-align: center;
+}
+
+.mainContent h1{
+  font-size: 56px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 100%;
+}
+
+.mainContent p {
+   font-size: 16px;
+  font-weight: 500;
+}
+
+.blackContainer {
+  color: white; 
+  width: 1530px;
+  height: 508px;
+  background-color: #121212;
+  display: block;
+  text-align: center;
+}
+.blackContainer h1 {
+  padding-top: 93px;
+}
+.boxContainer {
+  margin-top: 90px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.boxContainer p {
+  color: #666666;
+  width: 230px;
+  height: 38px;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.sectionContent {
+  display: block;
+
+}
+.sectionContent h2 {
+  width: 484px;
+font-size: 48px;
+font-weight: 400;
+line-height: 140%;
+}
+.sectionbuttons button{
+  color: white;
+  width: 192.38px;
+  height: 57px;
+  margin: 25px;
+  background-color: #121212;
+  border-radius: 5px;
+}
+.App-footer {
+  color: #e4e6eb;
+  text-align: justify;
+  display: flex;
+  justify-content: space-evenly;
+}
+.footerContent {
+  display: contents;
+ 
+}
+.footerContent ul{
+  list-style: none;
+  line-height: 250%;
+}
+.footerContent ul h2 {
+  color: #121212;
+}
+

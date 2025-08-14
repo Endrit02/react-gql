@@ -1,0 +1,15 @@
+.GetBrandList {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.brandContent {
+    width: 178px;
+    padding: 60px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.brand-img {
+    max-width: 120px;
+}
